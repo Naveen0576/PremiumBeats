@@ -1,0 +1,633 @@
+.specs {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	gap: 64px;
+}
+
+.storm_image {
+	width: 36px;
+}
+
+.second_row {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	width: 100%;
+	/* gap: 64px; */
+	padding: 0 4%;
+}
+
+.specs-leftside {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	gap: 32px;
+	width: fit-content;
+	padding: 0 16px;
+}
+
+.specs-rightside {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	width: 100%;
+	color: var(--white);
+	position: relative;
+	height: 100%;
+
+
+}
+
+.headphone_image {
+	width: 60%;
+}
+
+.spec_items {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	gap: 12px;
+
+	animation: slideInFromLeft 1.2s ease forwards;
+	animation-timeline: view();
+	animation-range: entry 0% cover 40%;
+}
+
+.outerellipse {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	width: 23vh;
+	/* height: 100px; */
+	height: 23vh;
+	background-color: rgba(255, 255, 255, 0.1);
+	border: 2px solid rgba(255, 255, 255, 0.1);
+	border-radius: 50%;
+}
+
+.innerellipse {
+	width: 75%;
+	height: 75%;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	background-color: rgba(128, 128, 128, 0.1);
+	border: 1px solid rgba(255, 255, 255, 0.1);
+	border-radius: 50%;
+}
+
+.description {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	gap: 12px;
+}
+
+.spec_number {
+	color: #dd4911;
+	text-align: center;
+	font-size: 32px;
+	font-weight: 700;
+	letter-spacing: 0.64px;
+}
+
+.spec_text {
+	color: #777;
+	text-align: center;
+	font-size: 16px;
+	font-weight: 400;
+	letter-spacing: 0.32px;
+}
+
+.leftspecsfirst {
+	display: flex;
+	width: 80%;
+	align-items: center;
+	justify-content: center;
+	gap: 14%;
+}
+
+.wave {
+	position: absolute;
+	width: 12%;
+		top: 64%;
+
+	transform: translate(-50%, -50%);
+
+		animation: scaleIn 1.2s ease forwards;
+	animation-timeline: view();
+	animation-range: entry 0% cover 40%;
+}
+
+.outside_ellipse {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	width: 68px;
+	height: 68px;
+	background: rgba(255, 255, 255, 0.1);
+	border: 1px solid rgba(255, 255, 255, 0.1);
+	backdrop-filter: blur(30px);
+	-webkit-backdrop-filter: blur(30px);
+	border-radius: 50%;
+}
+
+.innerside_ellipse {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	width: 28px;
+	height: 28px;
+	background-color: var(--orange);
+	border-radius: 50%;
+	border: 2px solid rgb(56, 53, 53);
+}
+
+.specs-right-downside {
+	display: flex;
+	flex-direction: column;
+	align-items: start;
+	gap: 16px;
+	position: absolute;
+	width: fit-content;
+
+		bottom: -64px;
+		left: 136px;
+
+		animation: slideInFromLeft 1.2s ease forwards;
+	animation-timeline: view();
+	animation-range: entry 0% cover 40%;
+}
+
+.specs-right-upside {
+	position: absolute;
+	display: flex;
+	justify-content: start;
+	align-items: start;
+	flex-direction: column;
+	gap: 16px;
+		top: -48px;
+		right: -16px;
+
+		animation: slideInFromRight 1.2s ease forwards;
+	animation-timeline: view();
+	animation-range: entry 0% cover 40%;
+}
+
+.lines {
+	position: absolute;
+	top: 190px;
+	left: 110px;
+}
+
+.lines-upper{
+	position: absolute;
+	top: 60px;
+	left: -80px;
+}
+
+.line1 {
+	position: absolute;
+	width: 102px;
+	height: 2px;
+	bottom: 66.3px;
+	left: -44px;
+	background-color: var(--white);
+}
+
+.line2 {
+	width: 160px;
+	height: 2px;
+	position: absolute;
+	bottom: 126.6px;
+	left: 28px;
+	background-color: var(--white);
+	transform: rotate(130deg);
+}
+
+.line3 {
+	position: absolute;
+	top: 25px;
+	right: 57px;
+	width: 120px;
+	height: 2px;
+	background-color: var(--white);
+	transform: rotate(130deg);
+}
+
+.line4 {
+	width: 160px;
+	height: 2px;
+	/* border:2px solid var(--white); */
+	background-color: var(--white);
+	position: absolute;
+	top: -21px;
+	right: -80px;
+}
+
+.lowercircle {
+	position: absolute;
+	width: 20px;
+	height: 20px;
+	border-radius: 50%;
+	background-color: var(--white);
+	bottom: 180px;
+	left: 150px;
+}
+
+.uppercircle {
+	position: absolute;
+	top: 65px;
+	right: 150px;
+	width: 20px;
+	height: 20px;
+	border-radius: 50%;
+	background-color: var(--white);
+}
+
+.lowertext {
+	display: flex;
+	flex-direction: column;
+	justify-content: start;
+	align-items: start;
+	gap: 12px;
+}
+
+.lowertext_details1 {
+	color: #fff;
+	font-size: 20px;
+	font-weight: 400;
+}
+
+.lowertext_details2 {
+	margin-top: -8px;
+	width: 16ch;
+	color: #777;
+	font-size: 14px;
+	font-weight: 400;
+}
+
+
+/* Tablet Portrait and Landscape */
+@media (max-width: 1024px) {
+	.specs {
+		gap: 48px;
+	}
+
+	.second_row {
+		flex-direction: column;
+		gap: 40px;
+	}
+
+	.specs-leftside {
+		flex-direction: row;
+		flex-wrap: wrap;
+		justify-content: center;
+		gap: 24px;
+		width: 100%;
+		padding: 0 20px;
+	}
+
+	.spec_items {
+		gap: 8px;
+	}
+
+	.outerellipse {
+		width: 18vh;
+		height: 18vh;
+	}
+
+	.spec_number {
+		font-size: 28px;
+		letter-spacing: 0.56px;
+	}
+
+	.spec_text {
+		font-size: 14px;
+		letter-spacing: 0.28px;
+	}
+
+	.specs-rightside {
+		position: relative;
+		width: 100%;
+		height: 400px;
+	}
+
+	.headphone_image {
+		width: 60%;
+	}
+
+	.wave {
+		width: 12%;
+		top: 60%;
+	}
+
+	.specs-right-downside {
+		bottom: -60px;
+		left: 20px;
+	}
+
+	.specs-right-upside {
+		top: -60px;
+		right: -100px;
+	}
+
+	.lowertext_details1 {
+		font-size: 18px;
+	}
+
+	.lowertext_details2 {
+		font-size: 12px;
+	}
+
+	.outside_ellipse {
+		width: 60px;
+		height: 60px;
+	}
+
+	.innerside_ellipse {
+		width: 24px;
+		height: 24px;
+	}
+}
+
+/* Mobile Portrait */
+@media (max-width: 480px) and (orientation: portrait) {
+	.specs {
+		gap: 32px;
+	}
+
+	.second_row {
+		gap: 24px;
+	}
+
+	.specs-leftside {
+		flex-direction: column;
+		gap: 20px;
+		padding: 0 16px;
+	}
+
+	.spec_items {
+		gap: 6px;
+	}
+
+	.outerellipse {
+		width: 15vh;
+		height: 15vh;
+	}
+
+	.storm_image {
+		width: 28px;
+	}
+
+	.spec_number {
+		font-size: 24px;
+		letter-spacing: 0.48px;
+	}
+
+	.spec_text {
+		font-size: 12px;
+		letter-spacing: 0.24px;
+	}
+
+	.specs-rightside {
+		height: 300px;
+		padding: 0 20px;
+	}
+
+	.headphone_image {
+		width: 80%;
+	}
+
+	.wave {
+		width: 16%;
+		top: 65%;
+	}
+
+	.specs-right-downside {
+		display: none;
+	}
+
+	.specs-right-upside {
+	display: none;
+		}
+
+		.lowertext_details1 {
+			font-size: 16px;
+		}
+
+		.lowertext_details2 {
+			font-size: 11px;
+			width: 14ch;
+		}
+
+		.outside_ellipse {
+			width: 50px;
+			height: 50px;
+		}
+
+		.innerside_ellipse {
+			width: 20px;
+			height: 20px;
+		}
+
+		.lines {
+			top: 150px;
+			left: 80px;
+		}
+
+		.lines-upper {
+			top: 40px;
+			left: -60px;
+		}
+
+		.line1, .line2, .line3, .line4 {
+			height: 1px;
+		}
+
+		.line1 {
+			width: 80px;
+			left: -30px;
+		}
+
+		.line2 {
+			width: 120px;
+			left: 20px;
+		}
+
+		.line3 {
+			width: 90px;
+			right: 40px;
+		}
+
+		.line4 {
+			width: 120px;
+			right: -60px;
+		}
+
+		.lowercircle, .uppercircle {
+			width: 16px;
+			height: 16px;
+		}
+
+		.lowercircle {
+			bottom: 140px;
+			left: 120px;
+		}
+
+		.uppercircle {
+			top: 50px;
+			right: 120px;
+		}
+}
+
+/* Mobile Landscape */
+@media (max-width: 812px) and (orientation: landscape) {
+	.specs {
+		gap: 20px;
+	}
+
+	.second_row {
+		flex-direction: row;
+		gap: 20px;
+		align-items: flex-start;
+	}
+
+	.specs-leftside {
+		flex-direction: column;
+		gap: 12px;
+		width: 40%;
+		padding: 0 10px;
+	}
+
+	.spec_items {
+		gap: 4px;
+		flex-direction: row;
+		justify-content: flex-start;
+		text-align: left;
+	}
+
+	.description {
+		align-items: flex-start;
+		gap: 4px;
+	}
+
+	.outerellipse {
+		width: 10vh;
+		height: 10vh;
+		flex-shrink: 0;
+	}
+
+	.storm_image {
+		width: 20px;
+	}
+
+	.spec_number {
+		font-size: 18px;
+		letter-spacing: 0.36px;
+	}
+
+	.spec_text {
+		font-size: 10px;
+		letter-spacing: 0.2px;
+	}
+
+	.specs-rightside {
+		width: 60%;
+		height: 250px;
+	}
+
+	.headphone_image {
+		width: 70%;
+	}
+
+	.wave {
+		width: 10%;
+		top: 55%;
+	}
+
+	.specs-right-downside {
+		bottom: -30px;
+		left: 5px;
+		gap: 8px;
+	}
+
+	.specs-right-upside {
+		top: -30px;
+		right: -50px;
+		gap: 8px;
+	}
+
+	.lowertext_details1 {
+		font-size: 14px;
+	}
+
+	.lowertext_details2 {
+		font-size: 9px;
+		width: 12ch;
+	}
+
+	.outside_ellipse {
+		width: 40px;
+		height: 40px;
+	}
+
+	.innerside_ellipse {
+		width: 16px;
+		height: 16px;
+	}
+
+	.lines {
+		top: 80px;
+		left: 50px;
+	}
+
+	.lines-upper {
+		top: 20px;
+		left: -40px;
+	}
+
+	.line1, .line2, .line3, .line4 {
+		height: 1px;
+	}
+
+	.line1 {
+		width: 60px;
+		left: -20px;
+	}
+
+	.line2 {
+		width: 80px;
+		left: 15px;
+	}
+
+	.line3 {
+		width: 60px;
+		right: 30px;
+	}
+
+	.line4 {
+		width: 80px;
+		right: -40px;
+	}
+
+	.lowercircle, .uppercircle {
+		width: 12px;
+		height: 12px;
+	}
+
+	.lowercircle {
+		bottom: 80px;
+		left: 80px;
+	}
+
+	.uppercircle {
+		top: 30px;
+		right: 80px;
+	}
+}
